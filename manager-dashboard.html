@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager Dashboard - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="manager-dashboard.html">Dashboard</a>
+        <button onclick="managerLogout()">Logout</button>
+    </nav>
+</header>
+
+<div class="manager-container">
+
+    <h1 id="managerWelcome">Manager Dashboard</h1>
+    <p>Hospital Overview and Management</p>
+
+    <div class="manager-statistics">
+
+        <div class="manager-card">
+            <h2 id="totalPatients">0</h2>
+            <p>Total Patients</p>
+        </div>
+
+        <div class="manager-card">
+            <h2 id="totalDoctors">6</h2>
+            <p>Total Doctors</p>
+        </div>
+
+        <div class="manager-card">
+            <h2 id="totalAppointments">0</h2>
+            <p>Total Appointments</p>
+        </div>
+
+        <div class="manager-card">
+            <h2 id="confirmedAppointments">0</h2>
+            <p>Confirmed</p>
+        </div>
+
+        <div class="manager-card">
+            <h2 id="cancelledAppointments">0</h2>
+            <p>Cancelled</p>
+        </div>
+
+        <div class="manager-card">
+            <h2 id="completedAppointments">0</h2>
+            <p>Completed</p>
+        </div>
+
+    </div>
+
+    <h2>All Patient Appointments</h2>
+
+    <div class="manager-table-container">
+
+        <table class="manager-table">
+
+            <thead>
+                <tr>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Department</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="managerAppointmentList"></tbody>
+
+        </table>
+
+    </div>
+
+    <h2>Hospital Management</h2>
+
+    <div class="manager-links">
+
+        <a href="my-appointments.html">
+            Patient Appointments
+        </a>
+
+        <a href="doctors.html">
+            View Doctors
+        </a>
+
+        <a href="doctor-login.html">
+            Doctor Portal
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital | Manager Portal</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

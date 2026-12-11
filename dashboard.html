@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html">Home</a>
+        <button onclick="logout()">Logout</button>
+    </nav>
+</header>
+
+<div class="dashboard-container">
+
+    <div class="welcome-section">
+        <h1 id="welcomeName">Welcome, Patient!</h1>
+        <p>Manage your healthcare appointments easily.</p>
+    </div>
+
+    <h2>Patient Information</h2>
+
+    <div class="profile-card">
+        <h3>My Profile</h3>
+        <p><strong>Name:</strong> <span id="patientName"></span></p>
+        <p><strong>Email:</strong> <span id="patientEmail"></span></p>
+        <p><strong>Phone:</strong> <span id="patientPhone"></span></p>
+        <p><strong>Age:</strong> <span id="patientAge"></span></p>
+        <p><strong>Gender:</strong> <span id="patientGender"></span></p>
+    </div>
+
+    <h2>Dashboard Services</h2>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>📅 Book Appointment</h3>
+            <p>Choose your doctor and book an appointment.</p>
+            <a href="doctors.html">Book Now</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📋 My Appointments</h3>
+            <p>View your upcoming appointments.</p>
+            <a href="my-appointments.html">View Appointments</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📖 Appointment History</h3>
+            <p>Check your previous appointments.</p>
+            <a href="my-appointments.html">View History</a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital | Patient Dashboard</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

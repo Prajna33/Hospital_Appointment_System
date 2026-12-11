@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <button id="adminLogout" onclick="adminLogout()" hidden>
+            Logout
+        </button>
+    </nav>
+</header>
+
+<!-- ADMIN LOGIN -->
+
+<div class="admin-login-container" id="adminLoginSection">
+
+    <h1>Admin Login</h1>
+    <p>Login to manage hospital activities.</p>
+
+    <form id="adminLoginForm">
+
+        <label>Email Address</label>
+        <input type="email" id="adminEmail"
+               placeholder="Enter admin email" required>
+
+        <label>Password</label>
+        <input type="password" id="adminPassword"
+               placeholder="Enter password" required>
+
+        <button type="submit">Admin Login</button>
+
+    </form>
+
+    <p id="adminLoginMessage"></p>
+
+    <p><a href="index.html">Back to Home</a></p>
+
+</div>
+
+
+<!-- ADMIN DASHBOARD -->
+
+<div class="admin-container" id="adminDashboard" hidden>
+
+    <h1>Admin Dashboard</h1>
+    <p>Welcome to City Care Hospital Administration.</p>
+
+    <div class="admin-stats">
+
+        <div class="admin-card">
+            <h2 id="adminPatients">0</h2>
+            <p>Total Patients</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminDoctors">0</h2>
+            <p>Total Doctors</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminAppointments">0</h2>
+            <p>Total Appointments</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminConfirmed">0</h2>
+            <p>Confirmed</p>
+        </div>
+
+        <div class="admin-card">
+            <h2 id="adminCancelled">0</h2>
+            <p>Cancelled</p>
+        </div>
+
+    </div>
+
+    <h2>Appointment Management</h2>
+
+    <div id="adminAppointmentList">
+        <!-- Appointment details appear here -->
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital | Admin Panel</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

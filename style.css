@@ -1,0 +1,1097 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f7ff;
+}
+
+header {
+    background: #0879b9;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1 {
+    color: #0879b9;
+    font-size: 36px;
+}
+
+button {
+    background: #0879b9;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* PATIENT REGISTRATION PAGE */
+
+.register-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.register-container h1 {
+    text-align: center;
+    color: #0879b9;
+}
+
+.register-container p {
+    text-align: center;
+    color: #555;
+}
+
+.register-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.register-container input,
+.register-container select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.register-container button {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 15px;
+}
+/* PATIENT LOGIN PAGE */
+
+.login-container {
+    width: 90%;
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #0879b9;
+}
+
+.login-container p {
+    text-align: center;
+    color: #555;
+}
+
+.login-container label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.login-container input[type="email"],
+.login-container input[type="password"],
+.login-container input[type="text"] {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.login-container .show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.login-container a {
+    color: #0879b9;
+    text-decoration: none;
+}
+
+#loginMessage {
+    font-weight: bold;
+}
+/* PATIENT DASHBOARD PAGE */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.welcome-section {
+    background: #0879b9;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.welcome-section h1 {
+    margin-top: 0;
+}
+
+.profile-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.profile-card h3 {
+    color: #0879b9;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.dashboard-card h3 {
+    color: #0879b9;
+}
+
+.dashboard-card p {
+    color: #555;
+    min-height: 45px;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    background: #0879b9;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    background: #055985;
+}
+
+header nav button {
+    background: white;
+    color: #0879b9;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #0879b9;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+/* DOCTOR SELECTION PAGE */
+
+.doctor-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.doctor-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.doctor-heading h1 {
+    color: #0879b9;
+    font-size: 32px;
+}
+
+.doctor-search {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.doctor-search input,
+.doctor-search select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.doctor-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.doctor-avatar {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #d9efff;
+    color: #0879b9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.doctor-card h3 {
+    color: #0879b9;
+    margin-bottom: 8px;
+}
+
+.doctor-card p {
+    color: #555;
+    margin: 9px 0;
+}
+
+.doctor-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.no-doctors {
+    text-align: center;
+    color: #777;
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 750px) {
+    .doctor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-search {
+        flex-direction: column;
+    }
+}
+/* APPOINTMENT BOOKING PAGE */
+
+.booking-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.booking-container h1 {
+    color: #0879b9;
+    text-align: center;
+}
+
+.booking-container > p {
+    text-align: center;
+    color: #555;
+}
+
+.selected-doctor {
+    background: #eaf6ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 25px 0;
+    border-left: 5px solid #0879b9;
+}
+
+.selected-doctor h2,
+.selected-doctor h3 {
+    color: #0879b9;
+}
+
+.selected-doctor p {
+    margin: 8px 0;
+}
+
+.booking-container label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.booking-container textarea {
+    resize: vertical;
+}
+
+.booking-container button {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+#bookingMessage {
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .booking-container {
+        padding: 20px;
+    }
+}
+
+/* APPOINTMENT CONFIRMATION PAGE */
+
+.confirmation-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #d9f7e5;
+    color: #159447;
+    font-size: 50px;
+    line-height: 75px;
+    margin: 0 auto 20px;
+    font-weight: bold;
+}
+
+.confirmation-container h1 {
+    color: #159447;
+}
+
+.success-message {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.appointment-details {
+    background: #f0f7ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.appointment-details h2 {
+    text-align: center;
+    color: #0879b9;
+}
+
+.appointment-details p {
+    padding: 10px 0;
+    border-bottom: 1px solid #d5e5f2;
+    overflow-wrap: anywhere;
+}
+
+.confirmed-status {
+    color: #159447;
+    font-weight: bold;
+}
+
+.confirmation-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.confirmation-buttons button {
+    flex: 1;
+}
+
+@media print {
+    header, footer, .confirmation-buttons {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .confirmation-container {
+        box-shadow: none;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 550px) {
+    .confirmation-buttons {
+        flex-direction: column;
+    }
+}
+/* MY APPOINTMENTS PAGE */
+
+.my-appointments-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.appointments-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.appointments-heading h1 {
+    color: #0879b9;
+}
+
+.appointments-heading p {
+    color: #666;
+}
+
+.appointment-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.summary-card h3 {
+    color: #0879b9;
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.summary-card p {
+    color: #555;
+    margin: 0;
+}
+
+.appointment-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.my-appointment-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-left: 5px solid #0879b9;
+}
+
+.my-appointment-card h2 {
+    color: #0879b9;
+    margin-top: 0;
+}
+
+.my-appointment-card p {
+    margin: 12px 0;
+    color: #444;
+    overflow-wrap: anywhere;
+}
+
+.appointment-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    background: #d9f7e5;
+    color: #16713a;
+}
+
+.appointment-status.cancelled {
+    background: #ffe1e1;
+    color: #b42318;
+}
+
+.appointment-status.completed {
+    background: #e4e8ff;
+    color: #3546a5;
+}
+
+.cancel-appointment-button {
+    background: #d93025;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.cancel-appointment-button:hover {
+    background: #b42318;
+}
+
+.no-appointments {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    color: #666;
+    grid-column: 1 / -1;
+}
+
+.appointment-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.appointment-link {
+    display: inline-block;
+    background: #0879b9;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.appointment-link:hover {
+    background: #065f91;
+}
+
+@media (max-width: 700px) {
+    .appointment-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* ADMIN DASHBOARD PAGE */
+
+.admin-login-container {
+    width: 90%;
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.admin-login-container h1 {
+    color: #0879b9;
+    text-align: center;
+}
+
+.admin-login-container p {
+    text-align: center;
+    color: #555;
+}
+
+.admin-login-container label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.admin-login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.admin-login-container button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.admin-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.admin-container h1 {
+    color: #0879b9;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.admin-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.admin-card h2 {
+    color: #0879b9;
+    font-size: 30px;
+}
+
+.admin-card p {
+    color: #555;
+}
+
+.admin-appointment-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-left: 5px solid #0879b9;
+}
+
+.admin-appointment-card h3 {
+    color: #0879b9;
+}
+
+.admin-appointment-card p {
+    overflow-wrap: anywhere;
+}
+
+.admin-appointment-card select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 8px;
+}
+
+.admin-update-button {
+    background: #0879b9;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.admin-empty {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+@media(max-width: 750px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 450px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+}
+/* DOCTOR LOGIN PAGE */
+
+.doctor-login-container {
+    width: 90%;
+    max-width: 420px;
+    margin: 70px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.doctor-login-container h1 {
+    text-align: center;
+    color: #0879b9;
+}
+
+.doctor-login-container p {
+    text-align: center;
+    color: #555;
+}
+
+.doctor-login-container label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.doctor-login-container input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.doctor-login-container button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+#doctorLoginMessage {
+    font-weight: bold;
+}
+/* DOCTOR DASHBOARD */
+
+.doctor-dashboard-container {
+    width: 94%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.doctor-welcome {
+    background: #0879b9;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.doctor-welcome h1 {
+    margin-top: 0;
+}
+
+.doctor-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 20px 0 35px;
+}
+
+.doctor-stat-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.doctor-stat-card h2 {
+    color: #0879b9;
+    font-size: 30px;
+}
+
+.doctor-stat-card p {
+    color: #555;
+}
+
+.doctor-table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.doctor-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.doctor-table th {
+    background: #0879b9;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.doctor-table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    color: #444;
+    vertical-align: top;
+}
+
+.doctor-table tr:hover {
+    background: #f0f7ff;
+}
+
+.doctor-table button {
+    padding: 9px 12px;
+    margin: 3px;
+    font-size: 13px;
+}
+
+.doctor-table .complete-button {
+    background: #159447;
+}
+
+.doctor-table .complete-button:hover {
+    background: #107536;
+}
+
+.doctor-table .problem-cell {
+    min-width: 180px;
+    max-width: 280px;
+    overflow-wrap: anywhere;
+}
+
+#doctorDashboardMessage {
+    text-align: center;
+    color: #0879b9;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    .doctor-statistics {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MANAGER LOGIN */
+
+.manager-login-container {
+    max-width: 430px;
+    width: 90%;
+    margin: 70px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.manager-login-container h1 {
+    text-align: center;
+    color: #0879b9;
+}
+
+.manager-login-container p {
+    text-align: center;
+    color: #555;
+}
+
+.manager-login-container label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.manager-login-container input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.manager-login-container button {
+    width: 100%;
+    margin-top: 25px;
+}
+/* MANAGER DASHBOARD */
+
+.manager-container {
+    width: 94%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.manager-container > h1 {
+    color: #0879b9;
+}
+
+.manager-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.manager-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.manager-card h2 {
+    color: #0879b9;
+    font-size: 30px;
+}
+
+.manager-card p {
+    color: #555;
+}
+
+.manager-table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.manager-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.manager-table th {
+    background: #0879b9;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.manager-table td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+.manager-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.manager-links a {
+    background: #0879b9;
+    color: white;
+    text-decoration: none;
+    padding: 13px 18px;
+    border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+    .manager-statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.doctor-schedule-section {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.doctor-schedule-section h2 {
+    color: #087cae;
+}
+
+.doctor-schedule-section h3 {
+    margin-top: 20px;
+}
+
+.doctor-schedule-section input {
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.doctor-schedule-section button {
+    background: #0788c5;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+

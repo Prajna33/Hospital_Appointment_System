@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="booking-container">
+
+    <h1>Book Your Appointment</h1>
+    <p>Choose your preferred date and time.</p>
+
+    <div class="selected-doctor">
+        <h2>Selected Doctor</h2>
+        <h3 id="doctorName">Loading...</h3>
+        <p id="doctorDepartment"></p>
+        <p id="doctorExperience"></p>
+        <p id="doctorFee"></p>
+    </div>
+
+    <form id="appointmentForm">
+
+        <label>Appointment Date</label>
+        <input type="date" id="appointmentDate" required>
+
+        <label>Available Time Slots</label>
+        <select id="appointmentTime" required>
+            <option value="">Select a time slot</option>
+        </select>
+
+        <label>Reason for Appointment</label>
+        <textarea id="appointmentReason"
+                  placeholder="Describe your reason for visiting"
+                  rows="4" required></textarea>
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+
+    <p id="bookingMessage"></p>
+
+    <p><a href="doctors.html">← Change Doctor</a></p>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

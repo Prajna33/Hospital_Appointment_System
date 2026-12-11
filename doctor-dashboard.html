@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="doctor-dashboard.html">Dashboard</a>
+        <button onclick="doctorLogout()">Logout</button>
+    </nav>
+</header>
+
+<div class="doctor-dashboard-container">
+
+    <div class="doctor-welcome">
+        <h1 id="doctorWelcome">Welcome Doctor</h1>
+        <p id="doctorDepartment"></p>
+        <p>Manage your patient appointments here.</p>
+    </div>
+
+    <h2>Dashboard Overview</h2>
+
+    <div class="doctor-statistics">
+
+        <div class="doctor-stat-card">
+            <h2 id="doctorTotalPatients">0</h2>
+            <p>Total Patients</p>
+        </div>
+
+        <div class="doctor-stat-card">
+            <h2 id="doctorConfirmed">0</h2>
+            <p>Confirmed Appointments</p>
+        </div>
+
+        <div class="doctor-stat-card">
+            <h2 id="doctorCompleted">0</h2>
+            <p>Completed Appointments</p>
+        </div>
+
+    </div>
+
+    <h2>My Patient Appointments</h2>
+
+    <div class="doctor-table-container">
+
+        <table class="doctor-table">
+
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Phone</th>
+                    <th>Appointment Date</th>
+                    <th>Time</th>
+                    <th>Patient Problem</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="doctorAppointmentList">
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p id="doctorDashboardMessage"></p>
+
+</div>
+<!-- DOCTOR SCHEDULE MANAGEMENT -->
+<section class="doctor-schedule-section">
+
+    <h2>Manage My Schedule</h2>
+
+    <!-- WORKING HOURS -->
+    <h3>Working Hours</h3>
+
+    <label>Start Time</label>
+    <input type="time" id="doctorStartTime" value="09:00">
+
+    <label>End Time</label>
+    <input type="time" id="doctorEndTime" value="17:00">
+
+    <!-- BREAK TIMINGS -->
+    <h3>Lunch / Break Timings</h3>
+
+    <label>Break Start</label>
+    <input type="time" id="breakStart">
+
+    <label>Break End</label>
+    <input type="time" id="breakEnd">
+
+    <button type="button" id="addDoctorBreak">
+        Add Break
+    </button>
+
+    <ul id="doctorBreakList"></ul>
+
+    <!-- HOLIDAYS -->
+    <h3>Manage Holidays</h3>
+
+    <label>Select Holiday Date</label>
+    <input type="date" id="doctorHolidayDate">
+
+    <button type="button" id="addDoctorHoliday">
+        Add Holiday
+    </button>
+
+    <ul id="doctorHolidayList"></ul>
+
+    <button type="button" id="saveDoctorSchedule">
+        Save My Schedule
+    </button>
+
+    <p id="scheduleMessage"></p>
+
+</section>
+<!-- END DOCTOR SCHEDULE MANAGEMENT -->
+<footer>
+    <p>© 2026 City Care Hospital | Doctor Portal</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

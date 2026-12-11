@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="doctors.html">Book Appointment</a>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<div class="my-appointments-container">
+
+    <div class="appointments-heading">
+        <h1>My Appointments</h1>
+        <p>View and manage your hospital appointments.</p>
+    </div>
+
+    <div class="appointment-summary">
+        <div class="summary-card">
+            <h3 id="totalCount">0</h3>
+            <p>Total Appointments</p>
+        </div>
+
+        <div class="summary-card">
+            <h3 id="confirmedCount">0</h3>
+            <p>Confirmed</p>
+        </div>
+
+        <div class="summary-card">
+            <h3 id="cancelledCount">0</h3>
+            <p>Cancelled</p>
+        </div>
+    </div>
+
+    <div id="appointmentList" class="appointment-list">
+        <!-- Appointment cards appear here -->
+    </div>
+
+    <div class="appointment-navigation">
+        <a href="dashboard.html" class="appointment-link">
+            Back to Dashboard
+        </a>
+
+        <a href="doctors.html" class="appointment-link">
+            Book New Appointment
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

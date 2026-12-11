@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Login - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<div class="login-container">
+
+    <h1>Patient Login</h1>
+    <p>Welcome back! Please login to continue.</p>
+
+    <form id="loginForm">
+
+        <label>Email Address</label>
+        <input type="email"
+               id="loginEmail"
+               placeholder="Enter your email"
+               required>
+
+        <label>Password</label>
+        <input type="password"
+               id="loginPassword"
+               placeholder="Enter your password"
+               required>
+
+        <label class="show-password">
+            <input type="checkbox" id="showPassword">
+            Show Password
+        </label>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="loginMessage"></p>
+
+    <p>New patient?
+        <a href="register.html">Create an Account</a>
+    </p>
+
+    <p><a href="index.html">Back to Home</a></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

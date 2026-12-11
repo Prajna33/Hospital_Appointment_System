@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation - City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏥 City Care Hospital</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<div class="confirmation-container">
+
+    <div class="success-icon">✓</div>
+
+    <h1>Appointment Confirmed!</h1>
+
+    <p class="success-message">
+        Your appointment has been successfully booked.
+    </p>
+
+    <div class="appointment-details">
+
+        <h2>Appointment Details</h2>
+
+        <p><strong>Appointment ID:</strong>
+            <span id="confirmId"></span></p>
+
+        <p><strong>Patient Name:</strong>
+            <span id="confirmPatient"></span></p>
+
+        <p><strong>Doctor Name:</strong>
+            <span id="confirmDoctor"></span></p>
+
+        <p><strong>Department:</strong>
+            <span id="confirmDepartment"></span></p>
+
+        <p><strong>Appointment Date:</strong>
+            <span id="confirmDate"></span></p>
+
+        <p><strong>Appointment Time:</strong>
+            <span id="confirmTime"></span></p>
+
+        <p><strong>Consultation Fee:</strong>
+            ₹<span id="confirmFee"></span></p>
+
+        <p><strong>Reason:</strong>
+            <span id="confirmReason"></span></p>
+
+        <p><strong>Status:</strong>
+            <span class="confirmed-status">Confirmed</span></p>
+
+    </div>
+
+    <div class="confirmation-buttons">
+
+        <button onclick="window.print()">
+            Print Appointment
+        </button>
+
+        <button onclick="location.href='dashboard.html'">
+            Back to Dashboard
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 City Care Hospital</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
